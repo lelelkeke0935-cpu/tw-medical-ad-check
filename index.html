@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>醫療廣告合規檢查</title>
+  <meta name="description" content="貼上醫療廣告文案，依醫療法第 61、86 條與衛福部函令，標出可能違規的字句。文字只在你的瀏覽器裡檢查，不會上傳。">
+  <link rel="stylesheet" href="web/style.css">
+  <script type="module" src="web/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>醫療廣告合規檢查</h1>
+      <p class="lead">貼上文案，標出可能違反醫療法的字句。文字只在你的瀏覽器裡檢查，不會上傳。</p>
+    </header>
+
+    <form id="form">
+      <label for="text">文案內容</label>
+      <textarea id="text" name="text" rows="8" spellcheck="false"
+        placeholder="例如：開幕慶！植牙限時 8 折，再送冷光美白，保證不痛。"></textarea>
+      <div class="actions">
+        <button type="submit">檢查</button>
+        <button type="button" id="sample" class="secondary">放入範例</button>
+      </div>
+    </form>
+
+    <section aria-labelledby="result-title">
+      <h2 id="result-title">結果</h2>
+      <p id="summary" role="status">還沒有檢查。</p>
+      <ol id="findings" class="findings"></ol>
+    </section>
+
+    <footer>
+      <p><strong>這不是法律意見。</strong>本工具只比對字詞，抓不到圖片上的字與語意暗示。最終請以主管機關與律師意見為準。</p>
+      <p>規則依據：醫療法第 61、86、87、103 條；衛生福利部 105 年 11 月 17 日衛部醫字第 1051667434 號令；衛生福利部 94 年 3 月 17 日衛署醫字第 0940203047 號公告。</p>
+    </footer>
+  </main>
+</body>
+</html>

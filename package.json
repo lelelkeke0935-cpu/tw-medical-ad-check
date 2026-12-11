@@ -1,0 +1,16 @@
+{
+  "name": "tw-medical-ad-check",
+  "version": "0.1.0",
+  "description": "台灣醫療廣告合規檢查：依醫療法第 61、86 條與衛福部函令，標出可能違規的字句（Taiwan medical advertising compliance checker）",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/check.mjs",
+  "bin": { "tw-med-ad-check": "bin/tw-med-ad-check.mjs" },
+  "files": ["src", "bin"],
+  "engines": { "node": ">=22" },
+  "keywords": ["taiwan", "medical", "advertising", "compliance", "醫療法", "醫療廣告"],
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "web": "python3 -m http.server 8765 --bind 127.0.0.1"
+  }
+}
